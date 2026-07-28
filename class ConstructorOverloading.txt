@@ -1,0 +1,52 @@
+class ConstructorOverloading {
+
+    ConstructorOverloading() {
+        System.out.println("Default Constructor Called");
+    }
+
+    ConstructorOverloading(int a) {
+        System.out.println("Integer Constructor Called");
+        System.out.println("Value: " + a);
+    }
+
+    ConstructorOverloading(int a, int b) {
+        System.out.println("Sum: " + (a + b));
+    }
+
+    ConstructorOverloading(double a) {
+        System.out.println("Double Constructor Called");
+        System.out.println("Value: " + a);
+    }
+
+    public static void main(String[] args) {
+
+        ConstructorOverloading obj1 = new ConstructorOverloading();
+        ConstructorOverloading obj2 = new ConstructorOverloading(10);
+
+        ConstructorOverloading obj3 = new ConstructorOverloading(10, 20);
+        ConstructorOverloading obj4 = new ConstructorOverloading(15.5);
+    }
+}
+
+class MethodOverload {
+
+    void display(int a) {
+        System.out.println("Integer value: " + a);
+    }
+
+    void display(int a, int b) {
+        System.out.println("Sum: " + (a + b));
+    }
+
+    void display(double a) {
+        System.out.println("Double value: " + a);
+    }
+
+    public static void main(String[] args) {
+        MethodOverload obj = new MethodOverload();
+
+        obj.display(10);        
+        obj.display(10, 20);    
+        obj.display(15.5);
+    }
+}
